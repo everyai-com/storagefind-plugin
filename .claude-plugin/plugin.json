@@ -1,0 +1,32 @@
+{
+  "name": "storagefind",
+  "version": "1.0.0",
+  "description": "Plan a self-storage rental: recommend unit size, estimate stay cost, compare unit offers, check climate control, plan rental dates, draft rental inquiry.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://storage-find.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/storagefind-plugin",
+  "license": "MIT",
+  "keywords": [
+    "check",
+    "climate",
+    "compare",
+    "control",
+    "cost",
+    "dates",
+    "draft",
+    "estimate",
+    "inquiry",
+    "offers",
+    "plan",
+    "recommend",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "StorageFind",
+  "documentationUrl": "https://storage-find.magicteams.ai/",
+  "supportUrl": "https://storage-find.magicteams.ai/support",
+  "privacyPolicyUrl": "https://storage-find.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://storage-find.magicteams.ai/terms"
+}

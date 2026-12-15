@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storagefind": {
+      "type": "http",
+      "url": "https://storage-find.magicteams.ai/mcp"
+    }
+  }
+}

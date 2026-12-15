@@ -1,0 +1,14 @@
+{
+  "name": "storagefind",
+  "description": "StorageFind: Plan a self-storage rental.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "storagefind",
+      "source": "./",
+      "description": "Plan a self-storage rental: recommend unit size, estimate stay cost, compare unit offers, check climate control, plan rental dates, draft rental inquiry."
+    }
+  ]
+}
