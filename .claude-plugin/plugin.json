@@ -1,6 +1,6 @@
 {
   "name": "storagefind",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan a self-storage rental: recommend unit size, estimate stay cost, compare unit offers, check climate control, plan rental dates, draft rental inquiry.",
   "author": {
     "name": "Magicteams AI"
